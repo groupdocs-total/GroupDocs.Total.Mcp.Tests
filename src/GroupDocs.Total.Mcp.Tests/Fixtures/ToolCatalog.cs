@@ -2,7 +2,7 @@ using ModelContextProtocol.Client;
 
 namespace GroupDocs.Total.Mcp.IntegrationTests.Fixtures;
 
-/// Resolves tool names by exact name. The Total MCP exposes 38 tools using
+/// Resolves tool names by exact name. The Total MCP exposes 39 tools using
 /// `{Product}{Verb}{Noun}` PascalCase naming, so the simple "keyword substring"
 /// pattern used by single-product MCPs would collide across domains
 /// (`add_annotation` vs `add_reply` vs `add_watermark`). Here we pin to the

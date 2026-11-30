@@ -16,12 +16,14 @@ public class ToolDiscoveryTests
         _output = output;
     }
 
-    // The 38 tools Total advertises. Ordered alphabetically inside each domain.
+    // The 39 tools Total advertises. Ordered alphabetically inside each domain.
     private static readonly string[] ExpectedTools =
     [
-        // Cross-product (2)
+        // Cross-product (3). get_license_status ships in GroupDocs.Mcp.Core 26.9.0+ and is
+        // snake_case on the wire; ByName resolves it through its snake_case fallback.
         "GetDocumentInfo",
         "GetDocumentPageImage",
+        "GetLicenseStatus",
         // Annotation (8)
         "AnnotationAddAnnotation",
         "AnnotationAddReply",
@@ -83,14 +85,14 @@ public class ToolDiscoveryTests
     }
 
     [Fact]
-    public async Task ListTools_ExposesAll38Tools()
+    public async Task ListTools_ExposesAll39Tools()
     {
         var catalog = await ToolCatalog.LoadAsync(_fixture.Client);
 
         foreach (var tool in catalog.All)
             _output.WriteLine($"tool: {tool.Name}");
 
-        Assert.Equal(38, catalog.All.Count);
+        Assert.Equal(ExpectedTools.Length, catalog.All.Count);
 
         foreach (var expected in ExpectedTools)
         {
