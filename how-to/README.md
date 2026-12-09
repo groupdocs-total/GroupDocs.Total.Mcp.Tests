@@ -4,7 +4,7 @@ Step-by-step guides for verifying and using every deployment channel of
 [`GroupDocs.Total.Mcp`](https://www.nuget.org/packages/GroupDocs.Total.Mcp).
 
 Each guide is self-contained — pick the one that matches your workflow. They
-all point at the same published artifact (`26.7.0` at time of writing).
+all point at the same published artifact (`26.12.1` at time of writing).
 
 | # | Guide | When to use |
 |---|---|---|
@@ -28,7 +28,7 @@ all point at the same published artifact (`26.7.0` at time of writing).
 
 ## Common context
 
-- All guides target `GroupDocs.Total.Mcp@26.7.0`. Substitute a newer version
+- All guides target `GroupDocs.Total.Mcp@26.12.1`. Substitute a newer version
   freely — the interfaces haven't changed.
 - The server exposes **38 tools across 10 product domains** (Annotation,
   Comparison, Conversion, Markdown, Merger, Metadata, Parser, Redaction,

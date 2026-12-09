@@ -1,13 +1,16 @@
 # GroupDocs.Total.Mcp.Tests
 
-Integration tests for the [`GroupDocs.Total.Mcp`](https://www.nuget.org/packages/GroupDocs.Total.Mcp)
-NuGet package — an MCP server that exposes
-[GroupDocs.Total](https://products.groupdocs.com/signature) as AI-callable tools.
+Tests for [GroupDocs.Total MCP Server](https://products.groupdocs.com/total/mcp/)
 
-This repository validates the **published** NuGet artifact end-to-end: it
-launches the server via `dnx`, connects as an MCP client, and exercises every
-advertised tool. It also doubles as a copy-pasteable set of example configs
-and user-facing how-to guides for every deployment channel.
+Integration tests for [`GroupDocs.Total.Mcp`](https://github.com/groupdocs-total/GroupDocs.Total.Mcp) —
+an MCP server that exposes [GroupDocs.Total](https://products.groupdocs.com/total) (the combined
+toolset of the GroupDocs products) as AI-callable tools.
+
+The server ships as a Docker image (`ghcr.io/groupdocs-total/total-net-mcp`): its package is over
+nuget.org's 250 MB limit, so there is no NuGet package. CI restores and builds this suite, and skips
+the `dnx` test run until a package exists. Locally, run it against a build on disk with
+`MCP_SERVER_DLL` (see the fixture). The repository also doubles as a copy-pasteable set of example
+configs and user-facing how-to guides for every deployment channel.
 
 ## Documentation
 

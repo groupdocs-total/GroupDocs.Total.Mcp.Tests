@@ -1,5 +1,9 @@
 # Install from NuGet
 
+> **GroupDocs.Total.Mcp is not on nuget.org.** The packed tool is over nuget.org's 250 MB limit, so
+> the server ships as a Docker image only — see [Run via Docker](02-run-via-docker.md). This guide
+> applies once a NuGet package is published; until then the commands below do not resolve.
+
 Two install routes from [`nuget.org/packages/GroupDocs.Total.Mcp`](https://www.nuget.org/packages/GroupDocs.Total.Mcp):
 
 1. **`dnx`** — run-on-demand (recommended for MCP clients). No install step.
@@ -28,7 +32,7 @@ Windows and `~/.dotnet/dnx` on Linux/macOS.
 ## Option 1 — dnx (recommended)
 
 ```bash
-dnx GroupDocs.Total.Mcp@26.7.0 --yes
+dnx GroupDocs.Total.Mcp@26.12.1 --yes
 ```
 
 The first invocation downloads the package into the NuGet cache; subsequent
@@ -85,7 +89,7 @@ Pipe an `initialize` + `tools/list` sequence to see the advertised tools:
   echo '{"jsonrpc":"2.0","method":"notifications/initialized"}'
   echo '{"jsonrpc":"2.0","id":2,"method":"tools/list"}'
   sleep 2
-) | GROUPDOCS_MCP_STORAGE_PATH=./docs dnx GroupDocs.Total.Mcp@26.7.0 --yes
+) | GROUPDOCS_MCP_STORAGE_PATH=./docs dnx GroupDocs.Total.Mcp@26.12.1 --yes
 ```
 
 You should see two JSON-RPC responses listing the 10 advertised tools (add_annotation, get_annotations, …).
@@ -127,7 +131,7 @@ Set via environment variables when launching:
 ```bash
 GROUPDOCS_MCP_STORAGE_PATH=/data/documents \
 GROUPDOCS_LICENSE_PATH=/secrets/GroupDocs.Total.lic \
-dnx GroupDocs.Total.Mcp@26.7.0 --yes
+dnx GroupDocs.Total.Mcp@26.12.1 --yes
 ```
 
 ## Native prerequisites
@@ -166,7 +170,7 @@ The server's `initialize` response includes `serverInfo.version`. With an MCP
 client:
 
 ```text
-initialize response → serverInfo: { name: "GroupDocs.Total.Mcp", version: "26.7.0" }
+initialize response → serverInfo: { name: "GroupDocs.Total.Mcp", version: "26.12.1" }
 ```
 
 This value comes from the published assembly's `AssemblyInformationalVersion`
