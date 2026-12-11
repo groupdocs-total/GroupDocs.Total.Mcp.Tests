@@ -40,7 +40,7 @@ Create the file if it doesn't exist.
       "args": [
         "run", "--rm", "-i",
         "-v", "/Users/you/Documents:/data",
-        "ghcr.io/groupdocs-total/total-net-mcp:26.12.1"
+        "ghcr.io/groupdocs-total/total-net-mcp:26.12.2"
       ],
       "env": {
         "GROUPDOCS_LICENSE_PATH": "/data/GroupDocs.Total.lic"
@@ -65,7 +65,7 @@ Copy-paste starter: [examples/cursor-mcp.json](../examples/cursor-mcp.json).
   "mcpServers": {
     "groupdocs-total": {
       "command": "dnx",
-      "args": ["GroupDocs.Total.Mcp@26.12.1", "--yes"],
+      "args": ["GroupDocs.Total.Mcp@26.12.2", "--yes"],
       "env": {
         "GROUPDOCS_MCP_STORAGE_PATH": "/Users/you/Documents"
       }
@@ -103,7 +103,7 @@ directly with `dotnet.exe`:
 }
 ```
 
-Populate the cache first by running `dnx GroupDocs.Total.Mcp@26.12.1 --yes` once
+Populate the cache first by running `dnx GroupDocs.Total.Mcp@26.12.2 --yes` once
 in a terminal, then point `args[0]` at the resulting
 `…\.nuget\packages\groupdocs.total.mcp\<version>\tools\net10.0\any\GroupDocs.Total.Mcp.dll`.
 

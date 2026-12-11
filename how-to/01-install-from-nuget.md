@@ -32,7 +32,7 @@ Windows and `~/.dotnet/dnx` on Linux/macOS.
 ## Option 1 — dnx (recommended)
 
 ```bash
-dnx GroupDocs.Total.Mcp@26.12.1 --yes
+dnx GroupDocs.Total.Mcp@26.12.2 --yes
 ```
 
 The first invocation downloads the package into the NuGet cache; subsequent
@@ -89,7 +89,7 @@ Pipe an `initialize` + `tools/list` sequence to see the advertised tools:
   echo '{"jsonrpc":"2.0","method":"notifications/initialized"}'
   echo '{"jsonrpc":"2.0","id":2,"method":"tools/list"}'
   sleep 2
-) | GROUPDOCS_MCP_STORAGE_PATH=./docs dnx GroupDocs.Total.Mcp@26.12.1 --yes
+) | GROUPDOCS_MCP_STORAGE_PATH=./docs dnx GroupDocs.Total.Mcp@26.12.2 --yes
 ```
 
 You should see two JSON-RPC responses listing the 10 advertised tools (add_annotation, get_annotations, …).
@@ -131,7 +131,7 @@ Set via environment variables when launching:
 ```bash
 GROUPDOCS_MCP_STORAGE_PATH=/data/documents \
 GROUPDOCS_LICENSE_PATH=/secrets/GroupDocs.Total.lic \
-dnx GroupDocs.Total.Mcp@26.12.1 --yes
+dnx GroupDocs.Total.Mcp@26.12.2 --yes
 ```
 
 ## Native prerequisites
@@ -170,7 +170,7 @@ The server's `initialize` response includes `serverInfo.version`. With an MCP
 client:
 
 ```text
-initialize response → serverInfo: { name: "GroupDocs.Total.Mcp", version: "26.12.1" }
+initialize response → serverInfo: { name: "GroupDocs.Total.Mcp", version: "26.12.2" }
 ```
 
 This value comes from the published assembly's `AssemblyInformationalVersion`
